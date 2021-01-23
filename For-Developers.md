@@ -3,18 +3,14 @@ ModComponent is intended to be used for creating mods that introduce new items.
 This page is supposed to contain information about how the get started, answer development related questions and show examples.
 
 # Unity
-~~AssetBundles can be created with Unity 2017.2.1 (free).~~  
-~~The Long Dark currently (v1.27) uses Unity 2017.2.1 (professional).~~
-
-Since version V1.41 The Long Dark uses Unity 2018.2.14.
+AssetBundles can be created with Unity 2019.4.3 (free).
 
 > The [template project](https://github.com/ds5678/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.  
 > The [sample project](https://github.com/ds5678/ModComponent/tree/master/Sample) from ModComponent shows how a simple item mod can look like.  
 
 # Wwise
-SoundBanks can be created with WWise 2017.2.1.6524.
-> Earlier version seem to produce SoundBanks that cannot be imported.<br/>
-> Later versions may be possible, but I haven't tested this.
+SoundBanks can be created with WWise 2018.1.11
+> This exact version is required. You will get a wrong version error otherwise.
 
 Registration is required and the non-commercial version is limited to 200 audio files per SoundBank, but using multiple SoundBanks should be possible.
 
