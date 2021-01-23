@@ -14,7 +14,9 @@ SoundBanks can be created with WWise 2018.1.11
 
 Registration is required and the non-commercial version is limited to 200 audio files per SoundBank, but using multiple SoundBanks should be possible.
 
-Audiokinetic provide some great (although lengthy) tutorials on youtube, e.g. <https://www.youtube.com/watch?v=JEp7Un7Vj44>
+I found this [tutorial](https://www.audiokinetic.com/courses/wwise101/?source=wwise101&id=quick_start_from_silence_to_sound#read) from Audiokinetic very helpful.
+
+Audiokinetic also provides some great (although lengthy) tutorials on youtube, e.g. <https://www.youtube.com/watch?v=JEp7Un7Vj44>
 
 > SoundBanks are registered using the [AssetLoader](https://github.com/ds5678/AssetLoader)
 
