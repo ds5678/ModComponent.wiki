@@ -70,7 +70,7 @@ See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/t
   * Add a collider.  
 This collider is used for detecting items under the reticle. A BoxCollider is usually good enough.
   * Add the [[components|Auto-Mapper]] from ModComponent that you need/want and configure them accordingly.
-  * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey".  
+  * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey". You can create a prefab by dragging an item from the Hierarchy to the Project Window.
 This is very important, because a lot of the functions in TLD expect items to have a name like that.
   * Move your new prefab into the "Prefabs" folder.
   * Add a suitable texture as inventory icon in the folder "InventoryGridIcons". (For details see [[Basic Item Configuration]])
