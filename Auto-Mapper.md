@@ -30,6 +30,8 @@ All item types share the basic configuration settings any item must have (like i
 
 ## ModBedComponent
 
+This component defines a bedroll-like item.
+
 ## ModClothingComponent
 
 This component defines a wearable clothing item.  
@@ -54,14 +56,18 @@ Most items from [Food-Pack](https://github.com/WulfMarius/Food-Pack) use this co
 <br clear="all"/>
 
 
-## ModGenericItem
+## ModGenericComponent
 
 This component defines a simple item without a primary function.  
 Since these items can still be picked up and assigned additional behaviours, they can be useful to design crafting ingredients (like scrap metal), fire starting equipment (like books), and items that can be harvested to yield useful resources (like newspaper).
 
-## ModLiquidItemComponent
+## ModLiquidComponent
+
+This component defines a container of water or kerosene.
 
 ## ModRifleComponent
+
+This component defines a custom rifle.
 
 ## ModToolComponent
 
@@ -83,7 +89,11 @@ The item becomes an accelerant that can be used to increase the chance to succes
 
 ## ModBurnableComponent
 
+The item can be burned in a fire.
+
 ## ModEvolveComponent
+
+The item will slowly evolve into another item. Curing is an example of this.
 
 ## ModFireStarterComponent
 
@@ -106,6 +116,12 @@ The required materials and tools can be configured.
 
 ## ModScentComponent
 
+The item gives off a scent that wildlife can smell.
+
 ## ModSharpenableComponent
 
+The item can be sharpened with a whetstone.
+
 ## ModStackableComponent
+
+The item can form stacks with itself. Also enables spawning item stacks similar to the Coffee Tin and Herbal Tea Box.
