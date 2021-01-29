@@ -20,7 +20,7 @@
 
 [[Installing MelonLoader]]
 
-[[Finding the Installation-Folder]]
+[[Finding the Installation Folder]]
 
 [[Installing a Mod]]
 
