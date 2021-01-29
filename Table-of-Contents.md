@@ -18,13 +18,13 @@
 
 ## Help and Tutorials
 
-[[Installing-MelonLoader]]
+[[Installing MelonLoader]]
 
-[[Finding-the-Installation-Folder]]
+[[Finding the Installation-Folder]]
 
-[[Installing-a-Mod]]
+[[Installing a Mod]]
 
-[[Missing-Mods-Folder]]
+[[Missing Mods Folder]]
 
 ## Lists
 
