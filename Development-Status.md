@@ -32,7 +32,9 @@ Gear spawns and loot table alterations seem to be working great. Unless an issue
 
 ## JSON files
 
-Due to unfortunate circumstances, mod components must be added outside of Unity Editor with a JSON file for each item. This will not change, however the format of these files may undergo significant changes as development progresses. However, there are some benefits to this separation. Asset bundles only need to be repackaged when the game's version of Unity changes. Users can also edit individual item properties more easily and without having Unity installed.
+Due to unfortunate circumstances, mod components must be added outside of Unity Editor with a JSON file for each item. This will not change, but the format of these files may undergo significant changes as development progresses. 
+
+However, there are some benefits to this separation. Asset bundles only need to be repackaged when the game's version of Unity changes. Users can also edit individual item properties more easily and without having Unity installed.
 
 ## Porting Item Packs
 
