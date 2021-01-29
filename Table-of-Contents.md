@@ -30,6 +30,8 @@
 
 [[Item Names]]
 
+[[Localizations]]
+
 [[Loot Tables]]
 
 [[Scenes]]
