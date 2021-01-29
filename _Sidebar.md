@@ -1,9 +1,7 @@
 [[Home]]
 
+[[Table of Contents]]
+
 [[Features]]
-
-[[For Developers]]
-
-[[Help and Tutorials]]
 
 [[FAQ]]
