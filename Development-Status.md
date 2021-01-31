@@ -8,7 +8,7 @@ Currently, the alcohol feature causes the game to glitch out. As long as you don
 
 ## Behavioral Components
 
-These should be working, but I haven't tested all of them.
+These should be working, but I haven't tested all of them. As part of updating ModComponent to run on Il2Cpp, I've added a Millable Component which allows an item to be repaired at the Milling Machine in Bleak Inlet.
 
 ## Blueprints
 
@@ -62,4 +62,4 @@ For an unknown reason, external textures are not being loaded at runtime. Soluti
 
 ## Tools
 
-Not working right now. High Priority.
+Has been programmed in and lightly tested. Does not work for lockers, ice fishing holes, or breaking down items.
