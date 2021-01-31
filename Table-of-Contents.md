@@ -56,7 +56,7 @@
 
 ## Component JSON Documentation
 
-Basic Information about Components
+[[Basic Information about Components]]
 
 Generic Component Documentation
 
@@ -78,7 +78,7 @@ Tool Component Documentation
 
 ## Behaviour JSON Documentation
 
-Basic Information about Behaviours
+[[Basic Information about Behaviours]]
 
 Accelerant Behaviour Documentation
 
