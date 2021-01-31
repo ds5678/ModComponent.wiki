@@ -5,7 +5,7 @@ This page explains how to get started using ModComponent.
 `Mods`<br/>
 |----`auto-mapped`<br/>
 |----|----`Item_JSONs`<br/>
-|----|----|-- all the component json files go here<br/>
+|----|----|---- all the component json files go here<br/>
 |----|---- any Unity3d asset bundles<br/>
 |----`blueprints`<br/>
 |----|---- any blueprint json files go here<br/>
@@ -37,7 +37,7 @@ This folder contains json files for adding blueprints to the game. Each json con
 
 ## gear-spawns
 
-This folder contains text files for altering loot tables and adding gear spawns to the game. These changes only take effect the game generates all of its "vanilla" loot (this typically happens on the start of a new save or when a scene is first entered). The information for creating these files can most easily be acquired with the [Coordinates-Grabber](https://github.com/ds5678/Coordinates-Grabber).
+This folder contains text files for altering loot tables and adding gear spawns to the game. These changes only take effect when the game generates all of its "vanilla" loot (this typically happens on the start of a new save or when a scene is first entered). The information for creating these files can most easily be acquired with the [Coordinates-Grabber](https://github.com/ds5678/Coordinates-Grabber).
 
 # Unity Editor Hierarchy
 
@@ -71,11 +71,11 @@ This folder contains the icons shown in the inventory menu. These icons are 512x
 
 ## Prefabs
 
-This folder contains your item prefabs. Their names need to be formatted like `GEAR_SampleItem.prefab`. Note that Unity Editor often doesn't display file extensions; be sure that you didn't name your file ~~GEAR_SampleItem.prefab.prefab~~. Prefabs need to have a transform component and a collider component (a box collider is normally good enough). If you're porting 1.56 mods, any old API components must be removed; the component data is entered in a json file outside of Unity Editor. This folder is included in the asset bundle.
+This folder contains your item prefabs. Their names need to be formatted like `GEAR_SampleItem.prefab`. Note that Unity Editor often doesn't display file extensions; be sure that you didn't name your file ~~GEAR_SampleItem.prefab.prefab~~. Prefabs need to have a transform component and a collider component (a box collider is normally good enough). If you're porting 1.56 mods, any old API components must be removed; their component data is now entered in a json file outside of Unity Editor. This folder is included in the asset bundle.
 
 ## Localization.csv
 
-This file is where you define any in-game text. It is not necessary to have an entry for every localization. Item names typically carry the ID `GAMEPLAY_SampleItem`. Similarly, item descriptions typically have the ID `GAMEPLAY_SampleItemDescription`. This file is included in the asset bundle.
+This file is where you define any in-game text. It is not necessary to have an entry for every localization. Item names typically carry an ID with the format `GAMEPLAY_SampleItem`. Similarly, item descriptions typically carry an ID with the format `GAMEPLAY_SampleItemDescription`. This file is included in the asset bundle.
 
 ## Plugins
 
