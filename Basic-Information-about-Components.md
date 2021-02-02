@@ -63,7 +63,7 @@ Each item must have exactly one json file which cannot be shared with other item
 
 ## ModGenericComponent
 
-This component serves as the base for all the others. As a result, its parameters are used when defining the data for any item. However, for brevity and consistency, I have only included the documentation for these parameters on the Generic Component Documentation page.
+This component serves as the base for all the others. As a result, its parameters are used when defining the data for any item. However, for brevity and consistency, I have only included the documentation for these parameters on the [[Generic Component Documentation]] page.
 
 ## Template JSON files
 
