@@ -3,8 +3,9 @@ ModComponent is intended to be used for creating mods that introduce new items.
 This page is supposed to contain information about how the get started, answer development related questions and show examples.
 
 # Unity
-AssetBundles can be created with Unity 2019.4.3 (free).
+Asset Bundles can be created with Unity 2019.4.3 (free).
 
+> These are currently outdated:
 > The [template project](https://github.com/ds5678/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.  
 > The [sample project](https://github.com/ds5678/ModComponent/tree/master/Sample) from ModComponent shows how a simple item mod can look like.  
 
