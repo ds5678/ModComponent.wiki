@@ -8,6 +8,8 @@
 
 [[FAQ]]
 
+[[Sample Bug Report]]
+
 ## Feature Explanations
 
 [[Alcohol]]
