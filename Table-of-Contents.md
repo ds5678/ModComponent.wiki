@@ -38,6 +38,8 @@
 
 [[Scenes]]
 
+[[Skill Type List]]
+
 ## Developer Pages
 
 [[Setup and Basic Configuration]]
@@ -58,17 +60,17 @@
 
 [[Basic Information about Components]]
 
-Generic Component Documentation
+[[Generic Component Documentation]]
 
-Clothing Component Documentation
+[[Clothing Component Documentation]]
 
-Cookable Component Documentation
+[[Cookable Component Documentation]]
 
 Cooking Pot Component Documentation
 
 Explosive Component Documentation
 
-Food Component Documentation
+[[Food Component Documentation]]
 
 Liquid Component Documentation
 
@@ -80,22 +82,22 @@ Tool Component Documentation
 
 [[Basic Information about Behaviours]]
 
-Accelerant Behaviour Documentation
+[[Accelerant Behaviour Documentation]]
 
-Burnable Behaviour Documentation
+[[Burnable Behaviour Documentation]]
 
-Evolve Behaviour Documentation
+[[Evolve Behaviour Documentation]]
 
-Firestarter Behaviour Documentation
+[[Firestarter Behaviour Documentation]]
 
-Harvestable Behaviour Domentation
+[[Harvestable Behaviour Domentation]]
 
-Millable Behaviour Documentation
+[[Millable Behaviour Documentation]]
 
-Repairable Behaviour Documentation
+[[Repairable Behaviour Documentation]]
 
-Scent Behaviour Documentation
+[[Scent Behaviour Documentation]]
 
-Sharpenable Behaviour Documentation
+[[Sharpenable Behaviour Documentation]]
 
-Stackable Behaviour Documentation
+[[Stackable Behaviour Documentation]]
