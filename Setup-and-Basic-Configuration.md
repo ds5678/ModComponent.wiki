@@ -4,11 +4,9 @@ This page explains how to get started using ModComponent.
 
 `Mods`<br/>
 |----`auto-mapped`<br/>
-|----|----`Item_JSONs`<br/>
-|----|----|---- all the component json files go here<br/>
-|----|---- any Unity3d asset bundles<br/>
+|----|---- all the component json files and any Unity3d asset bundles go here or in any subfolders<br/>
 |----`blueprints`<br/>
-|----|---- any blueprint json files go here<br/>
+|----|---- any blueprint json files go here or in any subfolders<br/>
 |----`gear-spawns`<br/>
 |----|---- any gearspawn text files go here<br/>
 |----`AssetLoader.dll`<br/>
@@ -25,15 +23,13 @@ With the exception of the Dev Console, all testing should be done without any ot
 
 ## auto-mapped
 
-This folder contains all the asset bundles from Unity Editor. The asset bundle names do not matter, but the names of the prefabs in the Unity Editor do matter. An asset bundle can contain multiple item prefabs.
+This folder and any subfolders contain all the asset bundles from Unity Editor and all the component json files for the prefabs in the asset bundles. The asset bundle names do not matter, but the names of the prefabs in the Unity Editor do matter. An asset bundle can contain multiple item prefabs.
 
-## Item_JSONs
-
-This folder contains all the component json files for the prefabs in the asset bundles. Each json file contains the component data for exactly one prefab. If an asset bundle contains multiple prefabs, each prefab will have its own json file. The naming of these json files is very important. If a prefab in Unity Editor is named `GEAR_SampleItem.prefab`, its corresponding json file must be named `sampleitem.json`. If a json file is missing or misnamed, it will cause an error. The format of these json files is subject to change. A folder will be created in the repository containing up-to-date templates for component jsons.
+Each json file contains the component data for exactly one prefab. If an asset bundle contains multiple prefabs, each prefab will have its own json file. The naming of these json files is very important. If a prefab in Unity Editor is named `GEAR_SampleItem.prefab`, its corresponding json file must be named `sampleitem.json`. If a json file is missing or misnamed, it will cause an error. The format of these json files is subject to change. A folder has been created in the repository containing up-to-date templates for component jsons.
 
 ## blueprints
 
-This folder contains json files for adding blueprints to the game. Each json contains the data for only one blueprint. The names of these blueprint jsons do not matter. The format of these jsons will change soon to reflect crafting changes since v1.56 of the game.
+This folder and any subfolders contain any json files for adding blueprints to the game. Each json contains the data for only one blueprint. The names of these blueprint jsons do not matter. The format of these jsons has changed since v1.56 of the game.
 
 ## gear-spawns
 
