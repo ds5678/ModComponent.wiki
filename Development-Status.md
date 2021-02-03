@@ -2,9 +2,13 @@
 
 ModComponent is in active development, so things are changing constantly. This page gives details on the progress of its development.
 
+## Icons
+
+It is a known issue that the mod isn't applying any external images to the in-game menus. This includes any crafting icons, inventory icons, and clothing doll layers. I am working on a solution.
+
 ## Alcohol
 
-Currently, the alcohol feature causes the game to glitch out. As long as you don't put alcohol in any food, everything should be fine.
+Currently, the alcohol feature causes the game to glitch out, so I disabled it. You can still assign an item to have alcohol in your json files, but the items will be treated as non-alcoholic until the alcohol feature is fixed.
 
 ## Behavioral Components
 
@@ -12,7 +16,7 @@ These should be working, but I haven't tested all of them. As part of updating M
 
 ## Blueprints
 
-The blueprint feature seems almost fully functional. However, there will still be some changes in the API.
+The blueprint feature seems fully functional. The format for the jsons is unlikely to change unless an issue is discovered.
 
 ## Clothing
 
@@ -24,7 +28,7 @@ These are early in development.
 
 ## Food and Cookable Items
 
-If they don't contain alcohol, external food items can be eaten/drunk without issues. However, they do not show up in the Radial Menu.
+These items can consumed without issue. However, they do not show up in the Radial Menu at this time.
 
 ## Gear Spawns
 
@@ -56,10 +60,6 @@ There is currently a serious bug affecting the Servings feature. It has been dis
 
 External skills currently have a major issue and are disabled for the time being.
 
-## Textures
-
-For an unknown reason, external textures are not being loaded at runtime. Solutions are being investigated.
-
 ## Tools
 
-Has been programmed in and lightly tested. Does not work for lockers, ice fishing holes, or breaking down items.
+Has been programmed in and lightly tested. Does not work for lockers, ice fishing holes, or breaking down items. JSON format may change significantly.
