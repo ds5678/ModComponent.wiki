@@ -28,3 +28,8 @@ Q: Can I link to your Github page or one of your mod's pages?<br/>
 A: Yes, the more the merrier. This is all public content after all.
 
 ***
+
+Q: I love your work and want to support you financially. How can I do that?<br/>
+A: I would greatly appreciate your support on my [Patreon](https://www.patreon.com/ds5678).
+
+***
