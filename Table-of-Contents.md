@@ -42,6 +42,8 @@
 
 [[Skill Type List]]
 
+[[Sound Names]]
+
 ## Developer Pages
 
 [[Setup and Basic Configuration]]
@@ -74,7 +76,7 @@ Explosive Component Documentation
 
 [[Food Component Documentation]]
 
-Liquid Component Documentation
+[[Liquid Component Documentation]]
 
 Rifle Component Documentation
 
