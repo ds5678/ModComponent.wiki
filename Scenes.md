@@ -1,21 +1,33 @@
-The following is a list of all scenes, that can be used to configure [[Gear-Spawns]]
+The following is a list of all scenes, that can be used to configure [[Gear Spawns]].
 
+* AshCabinD
+* AshCabinF
+* AshCanyonRegion
+* AshCaveA
+* AshCaveB
+* AshMine
+* AshWoodCabin
 * BankA
 * BarnHouseA
+* BarnHouseB
 * CampOffice
+* Cannery
+* CanneryMarshTransitionCave
+* CanneryTrailerA
 * CaveB
 * CaveC
 * CaveD
 * ChurchB
+* ChurchC
 * CoastalHouseA
 * CoastalHouseB
 * CoastalHouseC
 * CoastalHouseD
 * CoastalHouseE
 * CoastalHouseF
-* CoastalHouseG
 * CoastalHouseH
 * CoastalRegion
+* CommunityHallA
 * ConvenienceStoreA
 * CrashMountainRegion
 * Dam
@@ -31,6 +43,7 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * FishingCabinC
 * FishingCabinD
 * GreyMothersHouseA
+* Hangar
 * HighwayMineTransitionZone
 * HighwayTransitionZone
 * HouseBasementC
@@ -38,6 +51,8 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * HouseBasementF
 * HouseBasementPV
 * HuntingLodgeA
+* IceCaveA
+* IceCaveB
 * LakeCabinA
 * LakeCabinB
 * LakeCabinC
@@ -48,6 +63,7 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * LightHouseA
 * LoneLakeCabinA
 * MaintenanceShedA
+* MaintenanceShedB
 * MarshRegion
 * MiltonHouseA
 * MiltonHouseC
@@ -55,7 +71,6 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * MiltonHouseF1
 * MiltonHouseF2
 * MiltonHouseF3
-* MiltonHouseG
 * MiltonHouseH1
 * MiltonHouseH2
 * MiltonHouseH3
@@ -66,8 +81,6 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * MountaintownCaveA
 * MountaintownCaveB
 * MountaintownRegion
-* NorthernHighwayRegion
-* ObservatoryRegion
 * PostOfficeA
 * PrepperCacheA
 * PrepperCacheAurora
@@ -76,10 +89,16 @@ The following is a list of all scenes, that can be used to configure [[Gear-Spaw
 * PrepperCacheD
 * PrepperCacheE
 * PrepperCacheEmpty
+* PrepperCacheEmptyB
+* PrepperCacheEmptyC
 * PrepperCacheF
+* PrepperCacheHank
 * QuonsetGasStation
 * RadioControlHut
+* RadioControlHutB
 * RavineTransitionZone
+* RiverValleyRegion
+* RiverValleyTransitionCave
 * RuralRegion
 * RuralStoreA
 * SafeHouseA
