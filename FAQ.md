@@ -6,9 +6,11 @@ A: There are several ways someone could help me:<br/>
 - Checking for compatibility with other mods
 - Submitting bug reports
 - Finding fixes for known bugs
-- Pointing any errors (or things that need improved) in my documentation
+- Pointing out any errors (or things that need improved) in my documentation
+- Adding item spawn points to the world (more details if interested)
 
 ***
+
 Q: I have a great idea for a mod, but don't have the time/skills for it. Can you make that mod for me?<br/>
 A: I probably could, but my time is just as limited as anybody's and I have plenty of ideas myself. Nevertheless contact me anyway, maybe there's some coincidence and we want to build the same thing.
 
