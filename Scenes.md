@@ -1,7 +1,7 @@
 The following is a list of all scenes, that can be used to configure [[Gear Spawns]].
 
-* AshCabinD
-* AshCabinF
+* AshCabinD -- Miner's Folly
+* AshCabinF -- Angler's Den
 * AshCanyonRegion
 * AshCaveA
 * AshCaveB
@@ -11,7 +11,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * BarnHouseA
 * BarnHouseB
 * CampOffice
-* Cannery
+* CanneryRegion
 * CanneryMarshTransitionCave
 * CanneryTrailerA
 * CaveB
@@ -28,22 +28,22 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * CoastalHouseH
 * CoastalRegion
 * CommunityHallA
-* ConvenienceStoreA
+* ConvenienceStoreA -- Orca Gas Station
 * CrashMountainRegion
 * Dam
 * DamCaveTransitionZone
 * DamRiverTransitionZoneB
 * DamTrailerB
 * DamTransitionZone
-* FarmHouseA
+* FarmHouseA -- Pleasant Valley Farmstead
 * FarmHouseABasement
-* FarmHouseB
+* FarmHouseB -- Paradise Hills
 * FishingCabinA
 * FishingCabinB
 * FishingCabinC
 * FishingCabinD
 * GreyMothersHouseA
-* Hangar
+* Hangar -- From Story Mode
 * HighwayMineTransitionZone
 * HighwayTransitionZone
 * HouseBasementC
@@ -62,8 +62,8 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * LakeRegion
 * LightHouseA
 * LoneLakeCabinA
-* MaintenanceShedA
-* MaintenanceShedB
+* MaintenanceShedA -- In Broken Railroad
+* MaintenanceShedB -- Cannery Workshop
 * MarshRegion
 * MiltonHouseA
 * MiltonHouseC
@@ -94,14 +94,14 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * PrepperCacheF
 * PrepperCacheHank
 * QuonsetGasStation
-* RadioControlHut
-* RadioControlHutB
+* RadioControlHut -- In Pleasant Valley
+* RadioControlHutB -- Echo One Radio Tower
 * RavineTransitionZone
 * RiverValleyRegion
 * RiverValleyTransitionCave
 * RuralRegion
 * RuralStoreA
-* SafeHouseA
+* SafeHouseA -- Trapper's Cabin
 * TracksRegion
 * TrailerA
 * TrailerB
@@ -112,6 +112,6 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * WhalingShipA
 * WhalingStationRegion
 * WhalingWarehouseA
-* WoodCabinA
-* WoodCabinB
-* WoodCabinC
+* WoodCabinA -- Cannery Worker Residences
+* WoodCabinB -- Foreman's Retreat
+* WoodCabinC -- House with rim grill in Bleak Inlet
