@@ -1,119 +1,118 @@
 The following is a list of all scenes, that can be used to configure [[Gear Spawns]].
 
-| ID | In-Game Location |
-| ------ | --------------|
-| AshCabinD | Miner's Folly |
-| AshCabinF | Angler's Den |
-| AshCanyonRegion | |
-| AshCaveA | |
-| AshCaveB | |
-| AshMine | |
-| AshWoodCabin | |
-| BankA | |
-| BarnHouseA | Big Barn in Pleasant Valley |
-| BarnHouseB | Little Barn near Pleasant Valley Farmstead |
-| CampOffice | |
-| CanneryRegion | |
-| CanneryMarshTransitionCave | |
-| CanneryTrailerA | |
-| CaveB | |
-| CaveC | |
-| CaveD | |
-| ChurchB | |
-| ChurchC | |
-| CoastalHouseA | |
-| CoastalHouseB | |
-| CoastalHouseC | |
-| CoastalHouseD | JackRabbit |
-| CoastalHouseE | Misanthrope's |
-| CoastalHouseF | |
-| CoastalHouseH | |
-| CoastalRegion | |
-| CommunityHallA | |
-| ConvenienceStoreA | Orca Gas Station |
-| CrashMountainRegion | |
-| Dam | |
-| DamCaveTransitionZone | |
-| DamRiverTransitionZoneB | |
-| DamTrailerB | |
-| DamTransitionZone | |
-| FarmHouseA | Pleasant Valley Farmstead |
-| FarmHouseABasement | |
-| FarmHouseB | Paradise Hills |
-| FishingCabinA | Fishing Camp #1 |
-| FishingCabinB | |
-| FishingCabinC | Fishing Camp #2 |
-| FishingCabinD | Rabbit Grove |
-| GreyMothersHouseA | |
-| Hangar | From Story Mode |
-| HighwayMineTransitionZone | |
-| HighwayTransitionZone | |
-| HouseBasementC | Abandoned Harris Home |
-| HouseBasementE | |
-| HouseBasementF | |
-| HouseBasementPV | |
-| HuntingLodgeA | |
-| IceCaveA | |
-| IceCaveB | |
-| LakeCabinA | |
-| LakeCabinB | Fishing Camp #3 |
-| LakeCabinC | |
-| LakeCabinD | |
-| LakeCabinE | |
-| LakeCabinF | |
-| LakeRegion | |
-| LightHouseA | |
-| LoneLakeCabinA | |
-| MaintenanceShedA | In Broken Railroad |
-| MaintenanceShedB | Cannery Workshop |
-| MarshRegion | |
-| MiltonHouseA | |
-| MiltonHouseC | |
-| MiltonHouseD | |
-| MiltonHouseF1 | |
-| MiltonHouseF2 | |
-| MiltonHouseF3 | |
-| MiltonHouseH1 | |
-| MiltonHouseH2 | |
-| MiltonHouseH3 | |
-| MiltonTrailerB | |
-| MineTransitionZone | |
-| MountainCaveA | |
-| MountainCaveB | |
-| MountaintownCaveA | |
-| MountaintownCaveB | |
-| MountaintownRegion | |
-| PostOfficeA | |
-| PrepperCacheA | |
-| PrepperCacheAurora | |
-| PrepperCacheB | |
-| PrepperCacheC | |
-| PrepperCacheD | |
-| PrepperCacheE | |
-| PrepperCacheEmpty | Abandoned Prepper Cache |
-| PrepperCacheEmptyB | |
-| PrepperCacheEmptyC | |
-| PrepperCacheF | |
-| PrepperCacheHank | |
-| QuonsetGasStation | |
-| RadioControlHut | In Pleasant Valley |
-| RadioControlHutB | Echo One Radio Tower |
-| RavineTransitionZone | |
-| RiverValleyRegion | |
-| RiverValleyTransitionCave | |
-| RuralRegion | |
-| RuralStoreA | |
-| SafeHouseA | Trapper's Cabin |
-| TracksRegion | |
-| TrailerA | |
-| TrailerB | |
-| TrailerC | |
-| TrailerD | |
-| TrailerSShape | |
-| WhalingMine | |
-| WhalingShipA | |
-| WhalingStationRegion | |
-| WhalingWarehouseA | |
-| WoodCabinA | Cannery Worker Residences |
-| WoodCabinB | Foreman's Retreat |
-| WoodCabinC | House with rim grill in Bleak Inlet |
+| ID | In-Game Location | Region |
+| ------ | --------------| ----- |
+| AshCabinD | Miner's Folly | Ash Canyon |
+| AshCabinF | Angler's Den | Ash Canyon |
+| AshCanyonRegion | | Ash Canyon |
+| AshCaveA | | Ash Canyon |
+| AshCaveB | | Ash Canyon |
+| AshMine | | Ash Canyon |
+| BankA | | Mountain Town |
+| BarnHouseA | Big Barn in Pleasant Valley | Pleasant Valley |
+| BarnHouseB | Little Barn near Pleasant Valley Farmstead | Pleasant Valley |
+| CampOffice | | Mystery Lake |
+| CanneryRegion | | |
+| CanneryMarshTransitionCave | | |
+| CanneryTrailerA | | |
+| CaveB | | |
+| CaveC | | |
+| CaveD | | |
+| ChurchB | | |
+| ChurchC | | |
+| CoastalHouseA | | |
+| CoastalHouseB | | |
+| CoastalHouseC | | |
+| CoastalHouseD | JackRabbit | Coastal Highway |
+| CoastalHouseE | Misanthrope's | Coastal Highway |
+| CoastalHouseF | | |
+| CoastalHouseH | | |
+| CoastalRegion | | |
+| CommunityHallA | | Pleasant Valley |
+| ConvenienceStoreA | Orca Gas Station | Mountain Town |
+| CrashMountainRegion | | Timberwolf Mountain |
+| Dam | Upper Dam | Mystery Lake |
+| DamCaveTransitionZone | cave to Pleasant Valley | Winding River |
+| DamRiverTransitionZoneB | | Winding River |
+| DamTrailerB | | Mystery Lake |
+| DamTransitionZone | Lower Dam | Mystery Lake |
+| FarmHouseA | Pleasant Valley Farmstead | Pleasant Valley |
+| FarmHouseABasement | | Pleasant Valley |
+| FarmHouseB | Paradise Hills | |
+| FishingCabinA | Fishing Camp #1 | Coastal Highway |
+| FishingCabinB | | |
+| FishingCabinC | Fishing Camp #2 | Coastal Highway |
+| FishingCabinD | Rabbit Grove | Coastal Highway |
+| GreyMothersHouseA | | Mountain Town |
+| Hangar | From Story Mode | Wintermute |
+| HighwayMineTransitionZone | cave to Desolation Point | Crumbling Highway |
+| HighwayTransitionZone | | Crumbling Highway |
+| HouseBasementC | Abandoned Harris Home | Crumbling Highway |
+| HouseBasementE | | |
+| HouseBasementF | | |
+| HouseBasementPV | | |
+| HuntingLodgeA | | Broken Railroad |
+| IceCaveA | | Hushed River Valley |
+| IceCaveB | | Hushed River Valley |
+| LakeCabinA | | |
+| LakeCabinB | Fishing Camp #3 | Coastal Highway |
+| LakeCabinC | | |
+| LakeCabinD | | |
+| LakeCabinE | | |
+| LakeCabinF | | |
+| LakeRegion | | |
+| LightHouseA | | Desolation Point |
+| LoneLakeCabinA | | Mystery Lake |
+| MaintenanceShedA | In Broken Railroad | Broken Railroad |
+| MaintenanceShedB | Cannery Workshop | Bleak Inlet |
+| MarshRegion | | Forlorn Muskeg |
+| MiltonHouseA | | Mountain Town |
+| MiltonHouseC | | Mountain Town |
+| MiltonHouseD | | Mountain Town |
+| MiltonHouseF1 | | Mountain Town |
+| MiltonHouseF2 | | Mountain Town |
+| MiltonHouseF3 | | Mountain Town |
+| MiltonHouseH1 | | Mountain Town |
+| MiltonHouseH2 | | Mountain Town |
+| MiltonHouseH3 | | Mountain Town |
+| MiltonTrailerB | | Mountain Town |
+| MineTransitionZone | Cinder Hills Coal Mine | Pleasant Valley |
+| MountainCaveA | | |
+| MountainCaveB | | |
+| MountaintownCaveA | | Mountain Town |
+| MountaintownCaveB | | Mountain Town |
+| MountaintownRegion | | Mountain Town |
+| PostOfficeA | | Mountain Town |
+| PrepperCacheA | | |
+| PrepperCacheAurora | | |
+| PrepperCacheB | | |
+| PrepperCacheC | | |
+| PrepperCacheD | | |
+| PrepperCacheE | | |
+| PrepperCacheEmpty | Abandoned Prepper Cache | Pleasant Valley |
+| PrepperCacheEmptyB | | |
+| PrepperCacheEmptyC | | |
+| PrepperCacheF | | |
+| PrepperCacheHank | | |
+| QuonsetGasStation | | Coastal Highway |
+| RadioControlHut | In Pleasant Valley | Pleasant Valley |
+| RadioControlHutB | Echo One Radio Tower | Bleak Inlet |
+| RavineTransitionZone | | Ravine |
+| RiverValleyRegion | | Hushed River Valley |
+| RiverValleyTransitionCave | | Hushed River Valley |
+| RuralRegion | | Pleasant Valley |
+| RuralStoreA | | Pleasant Valley |
+| SafeHouseA | Trapper's Cabin | Mystery Lake |
+| TracksRegion | | Broken Railroad |
+| TrailerA | | |
+| TrailerB | | |
+| TrailerC | | |
+| TrailerD | Single Trailer near Hibernia Processing | Desolation Point |
+| TrailerSShape | Near Hibernia Processing | Desolation Point |
+| WhalingMine | | Desolation Point |
+| WhalingShipA | | Desolation Point |
+| WhalingStationRegion | | Desolation Point |
+| WhalingWarehouseA | | Desolation Point |
+| WoodCabinA | Cannery Worker Residences | Ash Canyon |
+| WoodCabinB | Foreman's Retreat | Ash Canyon |
+| WoodCabinC | House with rim grill in Bleak Inlet | Bleak Inlet |
