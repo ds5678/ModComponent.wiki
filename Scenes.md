@@ -1,7 +1,9 @@
 The following is a list of all scenes, that can be used to configure [[Gear Spawns]].
 
-* AshCabinD -- Miner's Folly
-* AshCabinF -- Angler's Den
+| ID | In-Game Location |
+| ------ | --------------|
+| AshCabinD | Miner's Folly |
+| AshCabinF | Angler's Den |
 * AshCanyonRegion
 * AshCaveA
 * AshCaveB
