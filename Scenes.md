@@ -1,30 +1,30 @@
 The following is a list of all scenes, that can be used to configure [[Gear Spawns]].
 
 | ID | In-Game Location | Region |
-| ------ | --------------| ----- |
+| ------ | :--------------:| :-----: |
 | AshCabinD | Miner's Folly | Ash Canyon |
 | AshCabinF | Angler's Den | Ash Canyon |
-| AshCanyonRegion | | Ash Canyon |
+| AshCanyonRegion | region | Ash Canyon |
 | AshCaveA | | Ash Canyon |
 | AshCaveB | | Ash Canyon |
-| AshMine | | Ash Canyon |
-| BankA | | Mountain Town |
+| AshMine | Gold Mine | Ash Canyon |
+| BankA | across from Grey Mother's House | Mountain Town |
 | BarnHouseA | Big Barn in Pleasant Valley | Pleasant Valley |
 | BarnHouseB | Little Barn near Pleasant Valley Farmstead | Pleasant Valley |
-| CampOffice | | Mystery Lake |
-| CanneryRegion | | |
-| CanneryMarshTransitionCave | | |
-| CanneryTrailerA | | |
+| CampOffice | Camp Office| Mystery Lake |
+| CanneryRegion | region | Bleak Inlet |
+| CanneryMarshTransitionCave | Connection with Forlorn Muskeg | Bleak Inlet |
+| CanneryTrailerA | | Bleak Inlet |
 | CaveB | | |
 | CaveC | | |
 | CaveD | | |
-| ChurchB | | |
-| ChurchC | | |
+| ChurchB | St. Christopher's Church | Mountain Town |
+| ChurchC | Pleasant Valley Church | Pleasant Valley |
 | CoastalHouseA | | |
 | CoastalHouseB | | |
 | CoastalHouseC | | |
 | CoastalHouseD | JackRabbit | Coastal Highway |
-| CoastalHouseE | Misanthrope's | Coastal Highway |
+| CoastalHouseE | | |
 | CoastalHouseF | | |
 | CoastalHouseH | | |
 | CoastalRegion | | |
@@ -40,10 +40,10 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | FarmHouseABasement | | Pleasant Valley |
 | FarmHouseB | Paradise Hills | |
 | FishingCabinA | Fishing Camp #1 | Coastal Highway |
-| FishingCabinB | | |
+| FishingCabinB | Inaccessible? | Coastal Highway |
 | FishingCabinC | Fishing Camp #2 | Coastal Highway |
-| FishingCabinD | Rabbit Grove | Coastal Highway |
-| GreyMothersHouseA | | Mountain Town |
+| FishingCabinD | Rabbit Grove / Destroyable Fishing Camp House | Coastal Highway |
+| GreyMothersHouseA | Big House on the hill | Mountain Town |
 | Hangar | From Story Mode | Wintermute |
 | HighwayMineTransitionZone | cave to Desolation Point | Crumbling Highway |
 | HighwayTransitionZone | | Crumbling Highway |
@@ -55,17 +55,17 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | IceCaveA | | Hushed River Valley |
 | IceCaveB | | Hushed River Valley |
 | LakeCabinA | | |
-| LakeCabinB | Fishing Camp #3 | Coastal Highway |
+| LakeCabinB | | |
 | LakeCabinC | | |
 | LakeCabinD | | |
 | LakeCabinE | | |
-| LakeCabinF | | |
-| LakeRegion | | |
-| LightHouseA | | Desolation Point |
-| LoneLakeCabinA | | Mystery Lake |
-| MaintenanceShedA | In Broken Railroad | Broken Railroad |
+| LakeCabinF | Inaccessible? | Ash Canyon |
+| LakeRegion | region | Mystery Lake |
+| LightHouseA | Lighthouse| Desolation Point |
+| LoneLakeCabinA | Lone Lake Cabin | Mystery Lake |
+| MaintenanceShedA | Maintenance Shed | Broken Railroad |
 | MaintenanceShedB | Cannery Workshop | Bleak Inlet |
-| MarshRegion | | Forlorn Muskeg |
+| MarshRegion | region | Forlorn Muskeg |
 | MiltonHouseA | | Mountain Town |
 | MiltonHouseC | | Mountain Town |
 | MiltonHouseD | | Mountain Town |
@@ -77,8 +77,8 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | MiltonHouseH3 | | Mountain Town |
 | MiltonTrailerB | | Mountain Town |
 | MineTransitionZone | Cinder Hills Coal Mine | Pleasant Valley |
-| MountainCaveA | | |
-| MountainCaveB | | |
+| MountainCaveA | | Timberwolf Mountain |
+| MountainCaveB | | Timberwolf Mountain |
 | MountaintownCaveA | | Mountain Town |
 | MountaintownCaveB | | Mountain Town |
 | MountaintownRegion | | Mountain Town |
