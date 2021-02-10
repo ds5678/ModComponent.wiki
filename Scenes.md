@@ -8,7 +8,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * AshMine
 * AshWoodCabin
 * BankA
-* BarnHouseA
+* BarnHouseA -- Big Barn in Pleasant Valley
 * BarnHouseB
 * CampOffice
 * CanneryRegion
@@ -22,8 +22,8 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * CoastalHouseA
 * CoastalHouseB
 * CoastalHouseC
-* CoastalHouseD
-* CoastalHouseE
+* CoastalHouseD -- JackRabbit
+* CoastalHouseE -- Misanthrope's
 * CoastalHouseF
 * CoastalHouseH
 * CoastalRegion
@@ -38,15 +38,15 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * FarmHouseA -- Pleasant Valley Farmstead
 * FarmHouseABasement
 * FarmHouseB -- Paradise Hills
-* FishingCabinA
+* FishingCabinA -- Fishing Camp #1
 * FishingCabinB
-* FishingCabinC
-* FishingCabinD
+* FishingCabinC -- Fishing Camp #2
+* FishingCabinD -- Rabbit Grove
 * GreyMothersHouseA
 * Hangar -- From Story Mode
 * HighwayMineTransitionZone
 * HighwayTransitionZone
-* HouseBasementC
+* HouseBasementC -- Abandoned Harris Home
 * HouseBasementE
 * HouseBasementF
 * HouseBasementPV
@@ -54,7 +54,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * IceCaveA
 * IceCaveB
 * LakeCabinA
-* LakeCabinB
+* LakeCabinB -- Fishing Camp #3
 * LakeCabinC
 * LakeCabinD
 * LakeCabinE
@@ -88,7 +88,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 * PrepperCacheC
 * PrepperCacheD
 * PrepperCacheE
-* PrepperCacheEmpty
+* PrepperCacheEmpty -- Abandoned Prepper Cache
 * PrepperCacheEmptyB
 * PrepperCacheEmptyC
 * PrepperCacheF
