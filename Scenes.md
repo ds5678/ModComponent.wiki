@@ -5,8 +5,8 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | AshCabinD | Miner's Folly | Ash Canyon |
 | AshCabinF | Angler's Den | Ash Canyon |
 | AshCanyonRegion | region | Ash Canyon |
-| AshCaveA | | Ash Canyon |
-| AshCaveB | | Ash Canyon |
+| AshCaveA | Connection Cave to Timberwolf Mountain | Ash Canyon |
+| AshCaveB | Cave on North Side of Map | Ash Canyon |
 | AshMine | Gold Mine | Ash Canyon |
 | BankA | across from Grey Mother's House | Mountain Town |
 | BarnHouseA | Big Barn in Pleasant Valley | Pleasant Valley |
@@ -27,10 +27,10 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | CoastalHouseE | | |
 | CoastalHouseF | | |
 | CoastalHouseH | | |
-| CoastalRegion | | |
+| CoastalRegion | region | Coastal Highway |
 | CommunityHallA | | Pleasant Valley |
 | ConvenienceStoreA | Orca Gas Station | Mountain Town |
-| CrashMountainRegion | | Timberwolf Mountain |
+| CrashMountainRegion | region | Timberwolf Mountain |
 | Dam | Upper Dam | Mystery Lake |
 | DamCaveTransitionZone | cave to Pleasant Valley | Winding River |
 | DamRiverTransitionZoneB | | Winding River |
@@ -48,10 +48,10 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | HighwayMineTransitionZone | cave to Desolation Point | Crumbling Highway |
 | HighwayTransitionZone | | Crumbling Highway |
 | HouseBasementC | Abandoned Harris Home | Crumbling Highway |
-| HouseBasementE | | |
-| HouseBasementF | | |
-| HouseBasementPV | | |
-| HuntingLodgeA | | Broken Railroad |
+| HouseBasementE | Inaccessible | |
+| HouseBasementF | Inaccessible | |
+| HouseBasementPV | Skeeter's Ridge | Pleasant Valley |
+| HuntingLodgeA | Hunting Lodge | Broken Railroad |
 | IceCaveA | | Hushed River Valley |
 | IceCaveB | | Hushed River Valley |
 | LakeCabinA | | |
