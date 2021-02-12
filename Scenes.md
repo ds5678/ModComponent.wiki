@@ -37,16 +37,16 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | DamTrailerB | | Mystery Lake |
 | DamTransitionZone | Lower Dam | Mystery Lake |
 | FarmHouseA | Pleasant Valley Farmstead | Pleasant Valley |
-| FarmHouseABasement | | Pleasant Valley |
-| FarmHouseB | Paradise Hills | |
+| FarmHouseABasement | Basement of the Farmstead | Pleasant Valley |
+| FarmHouseB | Paradise Hills | Mountain Town |
 | FishingCabinA | Fishing Camp #1 | Coastal Highway |
 | FishingCabinB | Inaccessible? | Coastal Highway |
 | FishingCabinC | Fishing Camp #2 | Coastal Highway |
 | FishingCabinD | Rabbit Grove / Destroyable Fishing Camp House | Coastal Highway |
 | GreyMothersHouseA | Big House on the hill | Mountain Town |
-| Hangar | From Story Mode | Wintermute |
+| Hangar | Initial scene in Wintermute | Wintermute |
 | HighwayMineTransitionZone | cave to Desolation Point | Crumbling Highway |
-| HighwayTransitionZone | | Crumbling Highway |
+| HighwayTransitionZone | transition zone | Crumbling Highway |
 | HouseBasementC | Abandoned Harris Home | Crumbling Highway |
 | HouseBasementE | Inaccessible | |
 | HouseBasementF | Inaccessible | |
@@ -82,7 +82,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | MountaintownCaveA | | Mountain Town |
 | MountaintownCaveB | | Mountain Town |
 | MountaintownRegion | | Mountain Town |
-| PostOfficeA | | Mountain Town |
+| PostOfficeA | Post Office | Mountain Town |
 | PrepperCacheA | | |
 | PrepperCacheAurora | | |
 | PrepperCacheB | | |
@@ -94,25 +94,25 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | PrepperCacheEmptyC | | |
 | PrepperCacheF | | |
 | PrepperCacheHank | | |
-| QuonsetGasStation | | Coastal Highway |
+| QuonsetGasStation | Quonset | Coastal Highway |
 | RadioControlHut | In Pleasant Valley | Pleasant Valley |
 | RadioControlHutB | Echo One Radio Tower | Bleak Inlet |
-| RavineTransitionZone | | Ravine |
-| RiverValleyRegion | | Hushed River Valley |
-| RiverValleyTransitionCave | | Hushed River Valley |
-| RuralRegion | | Pleasant Valley |
-| RuralStoreA | | Pleasant Valley |
+| RavineTransitionZone | transition zone | Ravine |
+| RiverValleyRegion | region | Hushed River Valley |
+| RiverValleyTransitionCave | cave from Mountain Town | Hushed River Valley |
+| RuralRegion | region | Pleasant Valley |
+| RuralStoreA | across from Community Hall | Pleasant Valley |
 | SafeHouseA | Trapper's Cabin | Mystery Lake |
-| TracksRegion | | Broken Railroad |
+| TracksRegion | region | Broken Railroad |
 | TrailerA | | |
 | TrailerB | | |
 | TrailerC | | |
 | TrailerD | Single Trailer near Hibernia Processing | Desolation Point |
 | TrailerSShape | Near Hibernia Processing | Desolation Point |
-| WhalingMine | | Desolation Point |
-| WhalingShipA | | Desolation Point |
-| WhalingStationRegion | | Desolation Point |
-| WhalingWarehouseA | | Desolation Point |
+| WhalingMine | Abandoned Mine #5 | Desolation Point |
+| WhalingShipA | The Riken | Desolation Point |
+| WhalingStationRegion | region | Desolation Point |
+| WhalingWarehouseA | Hibernia Processing | Desolation Point |
 | WoodCabinA | Cannery Worker Residences | Ash Canyon |
 | WoodCabinB | Foreman's Retreat | Ash Canyon |
 | WoodCabinC | House with rim grill in Bleak Inlet | Bleak Inlet |
