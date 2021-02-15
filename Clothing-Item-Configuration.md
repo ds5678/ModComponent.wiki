@@ -1,3 +1,5 @@
+> Disclaimer: This page is outdated.
+
 Configures items that can be worn.
 
 Uses all properties of [[Basic Items|Basic Item Configuration]]
