@@ -45,8 +45,8 @@ The maximum capacity (in liters) of the container.
 
 ## RandomizedQuantity
 *bool*<br/>
-If the container is for kerosene, should the amount be randomized?
+Should the amount be randomized?
 
 ## LiquidLiters
 *float*<br/>
-The initial amount of liquid this container contains. Does nothing if the liquid is kerosene and the quantity is randomized.
+The initial amount of liquid this container contains. Does nothing if the quantity is randomized.
