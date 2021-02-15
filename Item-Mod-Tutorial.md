@@ -1,3 +1,5 @@
+> Disclaimer: This page is outdated.
+
 Creating your own item mod with ModComponent involves 4 steps:
 
 1. Having 3D models, sounds and icons for the items you want to make
