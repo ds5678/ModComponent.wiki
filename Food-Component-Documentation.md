@@ -1,4 +1,4 @@
-> Disclaimer: Not well-tested
+> Disclaimer: Not well-tested, but appears to be working
 
 # Template
 ```
