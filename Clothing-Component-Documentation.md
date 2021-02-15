@@ -137,6 +137,6 @@ Name of the blend texture used for the paper doll view.
 *int*<br/>
 Drawing layer (as in drawing order) to be used for this clothing item. Items with higher values are drawn over items with lower values.
 
-## ImplementationType
+## ImplementationType - Currently Disabled
 *string*<br/>
 The name of the type implementing the specific game logic of this item. Use 'Namespace.TypeName,AssemblyName', e.g. 'ClothingPack.SkiGogglesImplementation,Clothing-Pack'. Leave empty if this item needs no special game logic. Untested
