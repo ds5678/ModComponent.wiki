@@ -66,6 +66,8 @@
 
 [[Generic Component Documentation]]
 
+Bed Component Documentation
+
 [[Clothing Component Documentation]]
 
 [[Cookable Component Documentation]]
@@ -73,6 +75,8 @@
 Cooking Pot Component Documentation
 
 Explosive Component Documentation
+
+[[First Aid Component Documentation]]
 
 [[Food Component Documentation]]
 
