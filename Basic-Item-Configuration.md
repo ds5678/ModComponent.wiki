@@ -1,3 +1,5 @@
+> Disclaimer: This page is outdated.
+
 See also [[Clothing Item Configuration]]
 
 # Localized Texts
