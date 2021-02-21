@@ -59,7 +59,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | LakeCabinC | | |
 | LakeCabinD | | |
 | LakeCabinE | | |
-| LakeCabinF | Inaccessible? | Ash Canyon |
+| LakeCabinF | | |
 | LakeRegion | region | Mystery Lake |
 | LightHouseA | Lighthouse| Desolation Point |
 | LoneLakeCabinA | Lone Lake Cabin | Mystery Lake |
