@@ -4,7 +4,7 @@ ModComponent is in active development, so things are changing constantly. This p
 
 ## Icons
 
-It is a known issue that the mod isn't applying any external images to the in-game menus. This includes any crafting icons, inventory icons, and clothing doll layers. I am working on a solution.
+It is a known issue that the mod isn't applying any external images to the clothing menu. I am working on a solution.
 
 ## Alcohol
 
@@ -28,7 +28,7 @@ These are early in development.
 
 ## Food and Cookable Items
 
-These items can consumed without issue. However, they do not show up in the Radial Menu at this time.
+These items can consumed without issue.
 
 ## Gear Spawns
 
@@ -39,6 +39,10 @@ Gear spawns and loot table alterations seem to be working great. Unless an issue
 Due to unfortunate circumstances, mod components must be added outside of Unity Editor with a JSON file for each item. This will not change, but the format of these files may undergo significant changes as development progresses. 
 
 However, there are some benefits to this separation. Asset bundles only need to be repackaged when the game's version of Unity changes. Users can also edit individual item properties more easily and without having Unity installed.
+
+## Implementations
+
+These are currently nonfunctional.
 
 ## Porting Item Packs
 
@@ -62,4 +66,4 @@ External skills currently have a major issue and are disabled for the time being
 
 ## Tools
 
-Has been programmed in and lightly tested. Does not work for lockers, ice fishing holes, or breaking down items. JSON format may change significantly.
+Has been programmed in and lightly tested. JSON format may change significantly.
