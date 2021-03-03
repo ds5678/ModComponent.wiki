@@ -1,3 +1,5 @@
+> Currently disabled
+
 ModComponent introduces Alcohol as a game mechanic.
 
 Food/drink items can contain alcohol (expressed as a percentage of their weight) and when consumed, that alcohol is consumed as well.
