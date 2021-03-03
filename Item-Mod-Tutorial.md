@@ -11,7 +11,13 @@ Creating your own item mod with ModComponent involves 4 steps:
 
 ## 3D Models
 
+Unity supports a wide variety of file types including `blend`, `obj`, and `fbx`.
+
 ## Sounds
+
+Sounds files are imported into WWise where they are configured and assembled into a sound bank.
+
+Only one version of WWise will work. It is listed on [[For Developers]]
 
 ## Textures
 
@@ -44,8 +50,9 @@ Usually there's no reason to disable mipmaps.
 
 ## Icons
 
-*TBD*
+Many icons need to be in PNG format for ModComponent to read them.
 
+Inventory Grid Icons are 512x512
 
 # Building an Asset Bundle
 
@@ -53,12 +60,13 @@ Usually there's no reason to disable mipmaps.
 
 The easiest way to start your Unity project is to use the template project: https://github.com/ds5678/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/ds5678/ModComponent/archive/master.zip) and then copy the "Template" folder)
 
-Ignore the contents of the folders "Editor" and "Plugins" for now, but do not delete them - They are required!
+Ignore the contents of the folder "Editor" for now, but do not delete it - They are required!
 
 > Remember that you need to save your scene and project to prevent loss of work and data.  
 Save when you feel like you completed a step and are confident that the current state of the project is good.  
 Consider using a versioning system like [Git](https://git-scm.com/), even if you don't intend to share your mod (which you should really do!)
 
+> Outdated:<br>
 > You can take a look at the [example project](https://github.com/ds5678/ModComponent/tree/master/Example) to see how the finished result might look.
 
 
@@ -71,7 +79,7 @@ See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/t
   * Create a new GameObject in the scene using the imported model
   * Add a collider.  
 This collider is used for detecting items under the reticle. A BoxCollider is usually good enough.
-  * Add the [[components|Auto-Mapper]] from ModComponent that you need/want and configure them accordingly.
+  * Add the [[component|Basic Information about Components]] and [[behaviours|Basic Information about Behaviours]] from ModComponent that you need/want and configure them accordingly.
   * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey". You can create a prefab by dragging an item from the Hierarchy to the Project Window.
 This is very important, because a lot of the functions in TLD expect items to have a name like that.
   * Move your new prefab into the "Prefabs" folder.
@@ -88,17 +96,16 @@ The asset bundle will be created as new file in the folder "AssetBundles" in you
 
 > Make sure you have the latest version of ModComponent and AssetLoader installed.
 
-* Create the folder "TheLongDark/mods/auto-mapped"
-* Copy your asset bundle into this folder.  
-*You can create additional subfolders inside "auto-mapped", this will keep it nice and tidy.*
+* Copy your asset bundle and its corresponding jsons into `TheLongDark/mods/auto-mapped`.  
+* You can create additional subfolders inside `auto-mapped`, this will keep it nice and tidy.*
 
 Optional:
 * Create a [[gear spawn configuration|Gear-Spawns]] for your item(s).  
-*If you do not provide a spawn configuration, the only way to obtain your item(s) will be console commands and crafting.*
+* If you do not provide a spawn configuration, the only way to obtain your item(s) will be console commands and crafting.*
 * Create a [[blueprint configuration|Blueprints]] for your item(s).  
-*If you do not provide a blueprint configuration, the only way to obtain your item(s) will be console commands and finding it somewhere in the game.*
+* If you do not provide a blueprint configuration, the only way to obtain your item(s) will be console commands and finding it somewhere in the game.*
 * Copy additional resources into the "auto-mapped" folder, e.g. sound banks, DLLs.  
-*This is only required if your mod needs those additional resources.*
+* This is only required if your mod needs those additional resources.*
 
 
 # Testing and Fine-Tuning
