@@ -1,5 +1,3 @@
-> Since version 2.0.0-pre
-
 Blueprints (crafting recipes) can be configured to appear additionally to the ones already present in the vanilla game.
 
 The `BlueprintReader` will look for configuration files in the directory `mods/blueprints`.
