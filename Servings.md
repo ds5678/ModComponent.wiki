@@ -1,3 +1,5 @@
+> Currently Disabled
+
 Food and drink items can be configured to contain more than one serving.
 
 Whenever such an item is used, at most one serving will be consumed by the player character.
