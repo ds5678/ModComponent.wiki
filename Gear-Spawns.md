@@ -1,5 +1,3 @@
-> Since version 1.3.1
-
 > Coordinates, rotations, item, scene and loot table names can be obtained in-game by using the [Coordinates-Grabber](https://github.com/ds5678/Coordinates-Grabber/releases/latest)
 
 Gear items (items that can be picked up) can be configured to appear additionally to the ones already present in the vanilla game.
