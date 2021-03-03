@@ -39,6 +39,6 @@ Eliminates the need to write glue code for mapping items.
 
 A tutorial for creating your own item mod with ModComponent
 
-Outdated
+> Outdated
 
 [[Item Mod Tutorial]]
