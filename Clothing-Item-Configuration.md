@@ -1,11 +1,17 @@
-> Disclaimer: This page is outdated.
-
 Configures items that can be worn.
 
 Uses all properties of [[Basic Items|Basic Item Configuration]]
 
+## Cheat Sheet
+
+[<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/clothing_cheatsheet.png" height="500">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/clothing_cheatsheet.png)
+
+The words are the Layer and Region of that slot. The number is the default draw layer for that layer and region.
+
 ## Region
-Where the item can be worn, e.h. Head, Feet.
+Where the item can be worn
+
+`Head`, `Chest`, `Hands`, `Legs`, `Feet`, `Accessory`
 
 ## Layer
 
@@ -27,12 +33,14 @@ There are different textures for the female and male clothing model and for dama
 This means there must be 4 additional textures for each clothing item.  
 The 4 textures must share a basename and be organized in a specific folder structure:
 
-* ClothingPaperDoll/Male/[main_basename].png *(male + undamaged)*
-* ClothingPaperDoll/Male/[main_basename]_dmg.png *(male + damaged)*
-* ClothingPaperDoll/Female/[main_basename]_F.png *(female + undamaged)*
-* ClothingPaperDoll/Female/[main_basename]_dmg_F.png *(female + damaged)*
+| Path | Texture Type |
+| :--------------:| :-----: |
+| `ClothingPaperDoll/Male/[main_basename]_HMM_.png` | (male + undamaged) |
+| `ClothingPaperDoll/Male/[main_basename]_HMM__dmg.png` | (male + damaged) |
+| `ClothingPaperDoll/Female/[main_basename]_HMF_.png` | (female + undamaged) |
+| `ClothingPaperDoll/Female/[main_basename]_HMF__dmg.png` | (female + damaged) |
 
-The field `Main Texture` is to be set to "[main_basename]".
+The field `MainTexture` in the item's json file is to be set to `[main_basename]_HMM_`.
 
 Two additional **grayscale** textures (one for female, one for male) determine how to blend between the undamaged and damaged textures.  
 The darker a blend area the less damage is required to render the damaged texture instead of the undamaged one.  
@@ -42,6 +50,4 @@ White areas will always render the undamaged texture, black areas will always re
 * ClothingPaperDoll/Male/[blend_basename]\_M\_.png *(male)*
 * ClothingPaperDoll/Female/[blend_basename]\_F\_.png *(female)*
 
-The field `Blend Texture` is to be set to "[blend_basename]\_M\_"
-
-<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/clothing-textures-01.png">  <img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/clothing-textures-02.png">
+The field `BlendTexture` in the item's json file is to be set to `[blend_basename]_M_`
