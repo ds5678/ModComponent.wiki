@@ -1,5 +1,3 @@
-> Disclaimer: This page is outdated.
-
 See also [[Clothing Item Configuration]]
 
 # Localized Texts
@@ -46,9 +44,9 @@ The item will be shown in the center of the screen, allowing to user to "inspect
 
 ## Default
 The default way is to always show the same model for the same item.  
-In this case `Inspect Model` and `Normal Model` are left empty and the item carries the `Renderer` and `Collider`.
+In this case `InspectModel` and `NormalModel` are left empty and the item carries the `Renderer` and `Collider`.
 
-[<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-01.png" height="200">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-01.png)  [<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-02.png" height="200">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-02.png)
+[<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-01.png" height="200">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-default-01.png)
 
 ## Alternative Inspect Model
 It is possible to show a different model during inspect.  
