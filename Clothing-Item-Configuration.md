@@ -34,7 +34,7 @@ This means there must be 4 additional textures for each clothing item.
 The 4 textures must share a basename and be organized in a specific folder structure:
 
 | Path | Texture Type |
-| :--------------:| :-----: |
+| --------------| :-----: |
 | `ClothingPaperDoll/Male/[main_basename]_HMM_.png` | (male + undamaged) |
 | `ClothingPaperDoll/Male/[main_basename]_HMM__dmg.png` | (male + damaged) |
 | `ClothingPaperDoll/Female/[main_basename]_HMF_.png` | (female + undamaged) |
