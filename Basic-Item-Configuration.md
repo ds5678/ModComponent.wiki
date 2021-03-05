@@ -58,5 +58,4 @@ In order to do this, the item itself **must not** carry a `Renderer` or `Collide
 Instead add one child with a `Renderer` for the "Inspect Mode Model" and another child with a `Renderer` and `Collider` for the "Normal Mode Model".  
 [<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-02.png" width="220">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-02.png) [<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-03.png" width="220">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-03.png) [<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-04.png" width="220">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-04.png)
 
-Then drag those children to the `Inspect Mode Model` and `Normal Mode Model` respectively.  
-[<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-05.png" height="200">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/inspect-alt-05.png)
+Take note of their names. You will need that information for the item's json file.
