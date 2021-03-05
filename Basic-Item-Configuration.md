@@ -7,7 +7,8 @@ See also [[Clothing Item Configuration]]
 All of the texts displayed in the game are localized in one way or another.  
 In the configuration of an item only the localization keys are supplied and those keys are replaced with the actual text matching the selected language of the user.
 
-Localized texts are provided as a CSV file, with languages as columns and keys/texts as rows.  
+Localized texts are provided as a JSON file, a template for which can be found in the Template Project
+They can all be provided as a CSV file, with languages as columns and keys/texts as rows.  
 The order of the languages is not important and the `AssetLoader` will automatically assign the texts to the languages available in-game.
 
 If the user uses a language not provided in the localization of the mod, those texts will be displayed in English (which is considered to be the default language).  
@@ -15,16 +16,8 @@ Localization keys without any assigned text will rendered as the key itself.
 
 It's a good idea to quote all texts, even if it isn't necessary in all cases.
 
-The localization file must be called Localization.csv!  
+The localization file must be called `Localization.json` or `Localization.csv`!  
 [<img src="https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/localization.png" height="200">](https://raw.githubusercontent.com/ds5678/ModComponent/master/Images/item-configuration/localization.png)
-
-Example:
-
-    Key, English, German  
-    GAMEPLAY_RubberDuck, "Rubber Duck", "Quietscheente","  
-    GAMEPLAY_RubberDuckDescription, "A little rubber duckie.", "Ein kleines Quietscheentchen."  
-    GAMEPLAY_Squeeze, "Squeeze", "Drücken"  
-
 
 > If a localization key is used more than once, only the "last one" will win as they replace each other.  
 > This can also be used to redefine pre-existing localization keys in the vanilla game.
