@@ -7,8 +7,12 @@ This page explains how to get started using ModComponent.
 |----|---- all the component json files and any Unity3d asset bundles go here or in any subfolders<br/>
 |----`blueprints`<br/>
 |----|---- any blueprint json files go here or in any subfolders<br/>
+|----`configuration`<br/>
+|----|---- contains a configuration file for ModComponent<br/>
+|----`existing-json`<br/>
+|----|---- a folder for an experimental feature<br/>
 |----`gear-spawns`<br/>
-|----|---- any gearspawn text files go here<br/>
+|----|---- any gearspawn text files go here or in any subfolders<br/>
 |----`AssetLoader.dll`<br/>
 |----`ModComponentAPI.dll`<br/>
 |----`ModComponentMapper.dll`<br/>
@@ -33,7 +37,7 @@ This folder and any subfolders contain any json files for adding blueprints to t
 
 ## gear-spawns
 
-This folder contains text files for altering loot tables and adding gear spawns to the game. These changes only take effect when the game generates all of its "vanilla" loot (this typically happens on the start of a new save or when a scene is first entered). The information for creating these files can most easily be acquired with the [Coordinates-Grabber](https://github.com/ds5678/Coordinates-Grabber).
+This folder and any subfolders contain text files for altering loot tables and adding gear spawns to the game. These changes only take effect when the game generates all of its "vanilla" loot (this typically happens on the start of a new save or when a scene is first entered). The information for creating these files can most easily be acquired with the [Coordinates-Grabber](https://github.com/ds5678/Coordinates-Grabber).
 
 # Unity Editor Hierarchy
 
@@ -45,7 +49,7 @@ This folder contains text files for altering loot tables and adding gear spawns 
 |----`Models`<br/>
 |----`InventoryGridIcons`<br/>
 |----`Prefabs`<br/>
-|----`Localization.csv`<br/>
+|----`Localization.json`<br/>
 
 > Any missing/nonexistent files or folders must be manually created
 
@@ -69,7 +73,7 @@ This folder contains the icons shown in the inventory menu. These icons are 512x
 
 This folder contains your item prefabs. Their names need to be formatted like `GEAR_SampleItem.prefab`. Note that Unity Editor often doesn't display file extensions; be sure that you didn't name your file ~~GEAR_SampleItem.prefab.prefab~~. Prefabs need to have a transform component and a collider component (a box collider is normally good enough). If you're porting 1.56 mods, any old API components must be removed; their component data is now entered in a json file outside of Unity Editor. This folder is included in the asset bundle.
 
-## Localization.csv
+## Localization.json
 
 This file is where you define any in-game text. It is not necessary to have an entry for every localization. Item names typically carry an ID with the format `GAMEPLAY_SampleItem`. Similarly, item descriptions typically carry an ID with the format `GAMEPLAY_SampleItemDescription`. This file is included in the asset bundle.
 
