@@ -1,11 +1,10 @@
-> Disclaimer: This page is outdated.
-
-Creating your own item mod with ModComponent involves 4 steps:
+Creating your own item mod with ModComponent involves 5 steps:
 
 1. Having 3D models, sounds and icons for the items you want to make
 2. Building an asset bundle with the Unity Editor
-3. Installing your mod
-4. Testing and fine-tuning
+3. Creating json files for the items you want to make
+4. Installing your mod
+5. Testing and fine-tuning
 
 # Assets (3D Models, Sounds, Textures and Icons)
 
@@ -60,7 +59,7 @@ Inventory Grid Icons are 512x512
 
 The easiest way to start your Unity project is to use the template project: https://github.com/ds5678/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/ds5678/ModComponent/archive/master.zip) and then copy the "Template" folder)
 
-Ignore the contents of the folder "Editor" for now, but do not delete it - They are required!
+Ignore the contents of the folder "Editor" for now, but do not delete it - It is required!
 
 > Remember that you need to save your scene and project to prevent loss of work and data.  
 Save when you feel like you completed a step and are confident that the current state of the project is good.  
@@ -70,16 +69,14 @@ Consider using a versioning system like [Git](https://git-scm.com/), even if you
 > You can take a look at the [example project](https://github.com/ds5678/ModComponent/tree/master/Example) to see how the finished result might look.
 
 
-* Decide which name you want to use for your asset bundle and assign the folders "InventoryGridIcons" and "Prefabs" and the file "Localization.csv" to the asset bundle with that name. Variants are not required.  
+* Decide which name you want to use for your asset bundle and assign the folders `InventoryGridIcons` and `Prefabs` and the file `Localization.json` to the asset bundle with that name. Variants are not required.  
 See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/topics/scripting/assetbundles-and-assetbundle-manager for how to do this.  
 (If your mod requires additional assets, you will need to assign them to the asset bundle as well.)
 
 * For each item you want to make, repeat the following steps:
   * Import your 3D model into the "Models" folder.
   * Create a new GameObject in the scene using the imported model
-  * Add a collider.  
-This collider is used for detecting items under the reticle. A BoxCollider is usually good enough.
-  * Add the [[component|Basic Information about Components]] and [[behaviours|Basic Information about Behaviours]] from ModComponent that you need/want and configure them accordingly.
+  * Add a collider.This collider is used for detecting items under the reticle. A BoxCollider is usually good enough.
   * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey". You can create a prefab by dragging an item from the Hierarchy to the Project Window.
 This is very important, because a lot of the functions in TLD expect items to have a name like that.
   * Move your new prefab into the "Prefabs" folder.
@@ -90,6 +87,9 @@ This is very important, because a lot of the functions in TLD expect items to ha
 * Export the asset bundle with the menu item "Assets > Build AssetBundles"  
 The asset bundle will be created as new file in the folder "AssetBundles" in your Unity project. The file will automatically receive the extension ".unity3d". Do not remove this extension - it is required by the Auto-Mapper.  
 (The folder "AssetBundles" will be next to the "Assets" folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
+
+* Create a json file for your item. Its naming is important. If your item is called `GEAR_CarKey`, then the json file should be named `carkey.json`.
+* Add the [[component|Basic Information about Components]] and [[behaviours|Basic Information about Behaviours]] from ModComponent that you need/want and configure them accordingly.
 
 
 # Installing your Mod
@@ -139,7 +139,7 @@ If you find anything that you want to change:
 * quit The Long Dark
 * go back to the Unity Editor and adjust the **prefab** (only the prefab is exported, not the GameObject in the scene)  
 or the inventory icon in "InventoryGridIcons"  
-or the texts in "Localization.csv"
+or the texts in "Localization.json"
 * export the asset bundle
 * copy the new asset bundle to "TheLongDark/mods/auto-mapped"
 * start testing again
