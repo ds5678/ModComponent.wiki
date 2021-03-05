@@ -4,7 +4,7 @@ ModComponent is in active development, so things are changing constantly. This p
 
 ## Icons
 
-It is a known issue that the mod isn't applying any external images to the clothing menu. I am working on a solution.
+It is a known issue that the mod isn't applying any external images to the clothing menu. I have fixed this on my local build. It will be part of the next update.
 
 ## Alcohol
 
@@ -16,7 +16,7 @@ These should be working, but I haven't tested all of them. As part of updating M
 
 ## Blueprints
 
-The blueprint feature seems fully functional. The format for the jsons is unlikely to change unless an issue is discovered.
+The blueprint feature seems fully functional. The format for the jsons is unlikely to change unless an issue is discovered or a game update adds a new feature.
 
 ## Clothing
 
@@ -58,7 +58,7 @@ I have not noticed any significant issues, but don't use this mod unless you're 
 
 ## Servings
 
-There is currently a serious bug affecting the Servings feature. It has been disabled for the moment.
+There is currently a bug affecting the Servings feature. It has been disabled for the moment. However, I am working on a fix.
 
 ## Skills
 
