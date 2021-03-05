@@ -5,8 +5,8 @@ This page is supposed to contain information about how the get started, answer d
 # Unity
 Asset Bundles can be created with Unity 2019.4.3 (free).
 
-> These are currently outdated:<br>
-> The [template project](https://github.com/ds5678/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.  
+> The [template project](https://github.com/ds5678/ModComponent/tree/master/Template/Unity) from ModComponent can be a good start for a new unity project.<br>
+> This sample project is currently outdated:<br>
 > The [sample project](https://github.com/ds5678/ModComponent/tree/master/Sample) from ModComponent shows how a simple item mod can look like.  
 
 # Wwise
