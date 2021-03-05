@@ -1,4 +1,4 @@
-If a mod uses only pre-existing game mechanics (like [Food-Pack](https://github.com/WulfMarius/Food-Pack)), it can be created without writing a single line of code. Writing code will only be required for creating new game mechanics.
+If a mod uses only pre-existing game mechanics (like [Food-Pack](https://github.com/ds5678/Food-Pack)), it can be created without writing a single line of code. Writing code will only be required for creating new game mechanics.
 
 # Boot Strapping
 
