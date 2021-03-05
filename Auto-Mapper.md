@@ -12,6 +12,6 @@ The assets in the bundle will be mapped and made available.
 * `.bnk`: This will be treated as a sound bank and loaded accordingly.  
 The sounds (event names) in bank will be made available.
 * `.dll`: This will be treated as an assembly and loaded accordingly.  
-The classes in the assembly will NOT be loaded or inspected for further bootstrapping. If you need bootstrapping from your assembly (e.g. harmony) put it directly in the "mods" directory, so the Mod-Loader will handle it.
+The classes in the assembly will NOT be loaded or inspected for further bootstrapping. If you need bootstrapping from your assembly (e.g. harmony) put it directly in the "mods" directory, so MelonLoader will handle it.
 
 All other files in `auto-mapped` will be ignored!
