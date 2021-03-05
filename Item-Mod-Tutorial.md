@@ -57,7 +57,7 @@ Inventory Grid Icons are 512x512
 
 > For this step you need the correct version of Unity installed. (listed on [[For-Developers]]).
 
-The easiest way to start your Unity project is to use the template project: https://github.com/ds5678/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/ds5678/ModComponent/archive/master.zip) and then copy the "Template" folder)
+The easiest way to start your Unity project is to use the template project: https://github.com/ds5678/ModComponent/tree/master/Template (Download the [whole repository as zip](https://github.com/ds5678/ModComponent/archive/master.zip) and then copy the `Template` folder)
 
 Ignore the contents of the folder "Editor" for now, but do not delete it - It is required!
 
@@ -77,16 +77,16 @@ See section "Working with AssetBundles" in https://unity3d.com/learn/tutorials/t
   * Import your 3D model into the "Models" folder.
   * Create a new GameObject in the scene using the imported model
   * Add a collider.This collider is used for detecting items under the reticle. A BoxCollider is usually good enough.
-  * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it "GEAR_...", e.g. "GEAR_CarKey". You can create a prefab by dragging an item from the Hierarchy to the Project Window.
+  * Create a [prefab](https://docs.unity3d.com/Manual/Prefabs.html) from your finished GameObject and name it `GEAR_...`, e.g. `GEAR_CarKey`. You can create a prefab by dragging an item from the Hierarchy to the Project Window.
 This is very important, because a lot of the functions in TLD expect items to have a name like that.
-  * Move your new prefab into the "Prefabs" folder.
-  * Add a suitable texture as inventory icon in the folder "InventoryGridIcons". (For details see [[Basic Item Configuration]])
-  * Add the required texts to "Localization.csv". (For details see [[Basic Item Configuration]])
+  * Move your new prefab into the `Prefabs` folder.
+  * Add a suitable texture as inventory icon in the folder `InventoryGridIcons`. (For details see [[Basic Item Configuration]])
+  * Add the required texts to `Localization.json`. (For details see [[Basic Item Configuration]])
 
 
 * Export the asset bundle with the menu item "Assets > Build AssetBundles"  
-The asset bundle will be created as new file in the folder "AssetBundles" in your Unity project. The file will automatically receive the extension ".unity3d". Do not remove this extension - it is required by the Auto-Mapper.  
-(The folder "AssetBundles" will be next to the "Assets" folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
+The asset bundle will be created as new file in the folder `AssetBundles` in your Unity project. The file will automatically receive the extension `.unity3d`. Do not remove this extension - it is required by the Auto-Mapper.  
+(The folder `AssetBundles` will be next to the `Assets` folder, so you won't see it in the Unity Editor. Use a file explorer instead.)
 
 * Create a json file for your item. Its naming is important. If your item is called `GEAR_CarKey`, then the json file should be named `carkey.json`.
 * Add the [[component|Basic Information about Components]] and [[behaviours|Basic Information about Behaviours]] from ModComponent that you need/want and configure them accordingly.
@@ -138,9 +138,9 @@ If you created an item with a primary function, e.g. food, test if you can use t
 If you find anything that you want to change:
 * quit The Long Dark
 * go back to the Unity Editor and adjust the **prefab** (only the prefab is exported, not the GameObject in the scene)  
-or the inventory icon in "InventoryGridIcons"  
-or the texts in "Localization.json"
+or the inventory icon in `InventoryGridIcons`  
+or the texts in `Localization.json`
 * export the asset bundle
-* copy the new asset bundle to "TheLongDark/mods/auto-mapped"
+* copy the new asset bundle to `TheLongDark/mods/auto-mapped`
 * start testing again
 * repeat until you're satisfied with the result.
