@@ -10,7 +10,7 @@ Creating your own item mod with ModComponent involves 5 steps:
 
 ## 3D Models
 
-Unity supports a wide variety of file types including `blend`, `obj`, and `fbx`.
+See [[3D Models]].
 
 ## Sounds
 
