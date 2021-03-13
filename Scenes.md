@@ -38,7 +38,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | DamTransitionZone | Lower Dam | Mystery Lake |
 | FarmHouseA | Pleasant Valley Farmstead | Pleasant Valley |
 | FarmHouseABasement | Basement of the Farmstead | Pleasant Valley |
-| FarmHouseB | Paradise Hills | Mountain Town |
+| FarmHouseB | Paradise Meadows | Mountain Town |
 | FishingCabinA | Fishing Camp #1 | Coastal Highway |
 | FishingCabinB | Inaccessible? | Coastal Highway |
 | FishingCabinC | Fishing Camp #2 | Coastal Highway |
