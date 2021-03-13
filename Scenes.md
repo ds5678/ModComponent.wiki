@@ -8,6 +8,7 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | AshCaveA | Connection Cave to Timberwolf Mountain | Ash Canyon |
 | AshCaveB | Cave on North Side of Map | Ash Canyon |
 | AshMine | Gold Mine | Ash Canyon |
+| AshWoodCabinA | Homesteader's Respite | Ash Canyon |
 | BankA | across from Grey Mother's House | Mountain Town |
 | BarnHouseA | Big Barn in Pleasant Valley | Pleasant Valley |
 | BarnHouseB | Little Barn near Pleasant Valley Farmstead | Pleasant Valley |
