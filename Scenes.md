@@ -80,9 +80,9 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | MineTransitionZone | Cinder Hills Coal Mine | Pleasant Valley |
 | MountainCaveA | | Timberwolf Mountain |
 | MountainCaveB | | Timberwolf Mountain |
-| MountaintownCaveA | | Mountain Town |
-| MountaintownCaveB | | Mountain Town |
-| MountaintownRegion | | Mountain Town |
+| MountainTownCaveA | | Mountain Town |
+| MountainTownCaveB | | Mountain Town |
+| MountainTownRegion | region | Mountain Town |
 | PostOfficeA | Post Office | Mountain Town |
 | PrepperCacheA | | |
 | PrepperCacheAurora | | |
