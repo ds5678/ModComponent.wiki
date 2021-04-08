@@ -84,16 +84,16 @@ The following is a list of all scenes, that can be used to configure [[Gear Spaw
 | MountainTownCaveB | | Mountain Town |
 | MountainTownRegion | region | Mountain Town |
 | PostOfficeA | Post Office | Mountain Town |
-| PrepperCacheA | | |
-| PrepperCacheAurora | | |
-| PrepperCacheB | | |
-| PrepperCacheC | | |
-| PrepperCacheD | | |
-| PrepperCacheE | | |
+| PrepperCacheA | Food Cache | |
+| PrepperCacheAurora | Episode 2 | |
+| PrepperCacheB | Weapons Cache | |
+| PrepperCacheC | Tools Cache | |
+| PrepperCacheD | Medicine Cache | |
+| PrepperCacheE | Clothing Cache | |
 | PrepperCacheEmpty | Abandoned Prepper Cache | Pleasant Valley |
-| PrepperCacheEmptyB | | |
+| PrepperCacheEmptyB | Episode 3 | |
 | PrepperCacheEmptyC | | |
-| PrepperCacheF | | |
+| PrepperCacheF | Firestarting Cache | |
 | PrepperCacheHank | | |
 | QuonsetGasStation | Quonset | Coastal Highway |
 | RadioControlHut | In Pleasant Valley | Pleasant Valley |
