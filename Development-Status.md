@@ -2,10 +2,6 @@
 
 ModComponent is in active development, so things are changing constantly. This page gives details on the progress of its development.
 
-## Icons
-
-It is a known issue that the mod isn't applying any external images to the clothing menu. I have fixed this on my local build. It will be part of the next update.
-
 ## Alcohol
 
 Currently, the alcohol feature causes the game to glitch out, so I disabled it. You can still assign an item to have alcohol in your json files, but the items will be treated as non-alcoholic until the alcohol feature is fixed.
@@ -20,7 +16,7 @@ The blueprint feature seems fully functional. The format for the jsons is unlike
 
 ## Clothing
 
-Clothing is mostly functional. There are a few issues I'm addressing.
+Clothing should be functional.
 
 ## Explosives
 
@@ -28,25 +24,31 @@ These are early in development.
 
 ## Food and Cookable Items
 
-These items can consumed without issue.
+These items can used without issue.
 
 ## Gear Spawns
 
-Gear spawns and loot table alterations seem to be working great. Unless an issue is uncovered, it is unlikely that the format for this will change at all.
+Gear spawns seem to be working perfect. I added a spawn tagging system to improve user control over the spawn rates. Loot table alterations are buggy; sometimes they work, sometimes not.
 
 ## JSON files
 
 Due to unfortunate circumstances, mod components must be added outside of Unity Editor with a JSON file for each item. This will not change, but the format of these files may undergo significant changes as development progresses. 
 
-However, there are some benefits to this separation. Asset bundles only need to be repackaged when the game's version of Unity changes. Users can also edit individual item properties more easily and without having Unity installed.
+## Liquid Items
+
+Work great. Added ability for water containers to have random amounts.
 
 ## Implementations
 
-These are currently nonfunctional.
+These should be working fine.
 
 ## Porting Item Packs
 
 Several Item Packs have already been ported, and others are in-progress. Most receive an upgrade whenever I port them.
+
+## Powder Component
+
+This is new! Items with this component can hold gunpowder.
 
 ## Rifle Component
 
@@ -66,4 +68,4 @@ External skills currently have a major issue and are disabled for the time being
 
 ## Tools
 
-Has been programmed in and lightly tested. JSON format may change significantly.
+Have been programmed in and lightly tested.
