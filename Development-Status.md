@@ -4,11 +4,15 @@ ModComponent is in active development, so things are changing constantly. This p
 
 ## Alcohol
 
-Currently, the alcohol feature causes the game to glitch out, so I disabled it. You can still assign an item to have alcohol in your json files, but the items will be treated as non-alcoholic until the alcohol feature is fixed.
+Alcohol is fully functioning.
+
+## Beds
+
+These should work.
 
 ## Behavioral Components
 
-These should be working, but I haven't tested all of them. As part of updating ModComponent to run on Il2Cpp, I've added a Millable Component which allows an item to be repaired at the Milling Machine in Bleak Inlet.
+These should be working, but I haven't tested all of them thoroughly. If you find a bug, let me know!
 
 ## Blueprints
 
@@ -57,10 +61,6 @@ Due to an abundance of other work, this has been marked as a low priority.
 ## Saving
 
 I have not noticed any significant issues, but don't use this mod unless you're prepared for the possibility that you could lose your save.
-
-## Servings
-
-There is currently a bug affecting the Servings feature. It has been disabled for the moment. However, I am working on a fix.
 
 ## Skills
 
