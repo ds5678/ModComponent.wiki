@@ -62,10 +62,6 @@ Configure which items can be stacked in the inventory.
 
 New [[blueprints|Blueprints]] can be defined for crafting existing or modded items.
 
-# Radial
-
-Items can be configured to appear in certain submenus of the radial control when they are present in the user's inventory.
-
 # Loot Tables and Item Spawns
 
 New items can be added to the existing loot tables and then spawn randomly while the player searches containers.  
@@ -74,7 +70,6 @@ It is also possible to change the spawn chance for existing items.
 New items can be made to spawn in locations with a configurable probability ("fixed" / "chance-based").
 
 Everything is configured by creating [[gear-spawn configurations|Gear-Spawns]]
-
 
 # Alternative Item Actions
 
