@@ -1,5 +1,3 @@
-> Currently disabled
-
 ModComponent introduces Alcohol as a game mechanic.
 
 Food/drink items can contain alcohol (expressed as a percentage of their weight) and when consumed, that alcohol is consumed as well.
@@ -20,3 +18,10 @@ This **helps preventing frostbite** but also results in an **increased risk for 
 * Starting at about 0.05%/0.5‰ blood alcohol concentration: **blurry vision**.
 
 * Starting at about 0.1%/1‰ blood alcohol concentration: **staggering**.
+
+## Console Commands
+
+* `set_alcohol_permille`
+* `set_alcohol_percent`
+* `get_alcohol_permille`
+* `get_alcohol_percent`
