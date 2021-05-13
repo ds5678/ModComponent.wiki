@@ -13,8 +13,7 @@ Items that treat afflications or restore condition.
 
 ### Food / Drink
 Consumable food and drink items, including things that can / need to be cooked.  
-These items may contain [[alcohol]] that can affect the player character.  
-These items may be configured to contain multiple [[servings]].
+These items may contain [[alcohol]] that can affect the player character.
 
 ### Generic Items
 Items that don't have a primary function, but can still be carried around in the players inventory.  
