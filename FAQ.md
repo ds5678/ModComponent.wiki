@@ -2,7 +2,7 @@
 
 Q: I want to help you improve your work. How can I do that?<br/>
 A: There are several ways someone could help me:<br/>
-- Adding and Verifying translations in any `Localization.csv` file on my other projects
+- Adding and Verifying translations in any `Localization.json` file on my other projects
 - Checking for compatibility with other mods
 - Submitting bug reports
 - Finding fixes for known bugs
