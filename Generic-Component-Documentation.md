@@ -11,7 +11,6 @@
                                 "MaxHP" : 100,
                                 "InitialCondition" : "Perfect",
                                 "InventoryCategory" : "Auto",
-                                "Radial" : "None",
                                 "PickUpAudio" : "",
                                 "PutBackAudio" : "",
                                 "StowAudio" : "Play_InventoryStow",
@@ -62,10 +61,6 @@ The initial condition of the item when found or crafted.
 ## InventoryCategory
 `Auto`, `Clothing`, `FirstAid`, `Firestarting`, `Food`, `Material`, or `Tool`<br/>
 The inventory category to be used for this item. Leave at `Auto` for a sensible default.
-
-## Radial
-`None`, `Campcraft`, `LightSources`, `Navigation`, or `Weapons`<br/>
-To which radial submenu should this item be added?
 
 ## PickUpAudio
 *string*<br/>
