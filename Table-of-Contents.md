@@ -14,11 +14,11 @@
 
 [[Alcohol]]
 
+[[Alternative Actions]]
+
 [[Blueprints]]
 
 [[Gear Spawns]]
-
-[[Servings]]
 
 ## Help and Tutorials
 
@@ -68,25 +68,37 @@
 
 [[Generic Component Documentation]]
 
-Bed Component Documentation
+[[Bed Component Documentation]]
+
+[[Body Harvest Component Documentation]]
 
 [[Clothing Component Documentation]]
 
 [[Cookable Component Documentation]]
 
-Cooking Pot Component Documentation
+[[Cooking Pot Component Documentation]]
 
-Explosive Component Documentation
+[[Collectible Component Documentation]]
+
+[[Explosive Component Documentation]]
 
 [[First Aid Component Documentation]]
 
 [[Food Component Documentation]]
 
+[[Generic Equippable Component Documentation]]
+
 [[Liquid Component Documentation]]
 
-Rifle Component Documentation
+[[Powder Component Documentation]]
 
-Tool Component Documentation
+[[Random Item Component Documentation]]
+
+[[Random Weighted Item Component Documentation]]
+
+[[Rifle Component Documentation]]
+
+[[Tool Component Documentation]]
 
 ## Behaviour JSON Documentation
 
