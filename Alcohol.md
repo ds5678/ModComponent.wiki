@@ -19,6 +19,8 @@ This **helps preventing frostbite** but also results in an **increased risk for 
 
 * Starting at about 0.1%/1‰ blood alcohol concentration: **staggering**.
 
+* Effects reach their maximum levels at 0.25%/2.5‰ blood alcohol concentration.
+
 ## Console Commands
 
 * `set_alcohol_permille`
