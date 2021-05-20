@@ -5,7 +5,8 @@
                                 "SingleUnitTextId" : "GAMEPLAY_HotCocoaBoxStackSingle",
                                 "MultipleUnitTextId" : "GAMEPLAY_HotCocoaBoxStackMultiple",
                                 "StackSprite" : "",
-                                "UnitsPerItem" : 8
+                                "UnitsPerItem" : 8,
+                                "ChanceFull" : 80
                              }
 }
 ```
@@ -28,4 +29,8 @@ An optional sprite name (from a UIAtlas) that will be add to the stack. Not test
 
 ## UnitsPerItem
 *int*<br/>
-The units each item contains. For example, Coffee tins and Herbal Tea boxes each have 5 units.
+The default number of units to make a full stack. For example, Coffee tins and Herbal Tea boxes each have 5 units.
+
+## ChanceFull
+*float*<br/>
+Percent chance of the item having a full stack.
