@@ -10,7 +10,6 @@
                             "MaxHP" : 100,
                             "InitialCondition" : "Random",
                             "InventoryCategory" : "Food",
-                            "Radial" : "None",
                             "PickUpAudio" : "",
                             "PutBackAudio" : "",
                             "StowAudio" : "Play_InventoryStow",
