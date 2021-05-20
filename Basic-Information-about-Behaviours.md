@@ -66,7 +66,6 @@ If someone was adding another book to the game, this could potentially be the js
                                 "MaxHP" : 100,
                                 "InitialCondition" : "Perfect",
                                 "InventoryCategory" : "Firestarting",
-                                "Radial" : "None",
                                 "PickUpAudio" : "",
                                 "PutBackAudio" : "",
                                 "StowAudio" : "Play_InventoryStow",
