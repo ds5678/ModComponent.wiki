@@ -5,7 +5,8 @@
                                 "Audio" : "",
                                 "Minutes" : 10,
                                 "YieldCounts" : [1],
-                                "YieldNames" : ["GEAR_ScrapMetal"]
+                                "YieldNames" : ["GEAR_ScrapMetal"],
+                                "RequiredToolNames" : []
                             }
 }
 ```
@@ -16,16 +17,20 @@
 
 ## Audio
 *string*<br/>
-The audio to play while harvesting
+The audio to play while harvesting.
 
 ## Minutes
 *int*<br/>
 How many in-game minutes does it take to harvest this item?
 
 ## YieldCounts
-*Array of string text*<br/>
-The names of the Gear Items that harvesting will yield
+*Array of int numbers*<br/>
+The numbers of each Gear Item that harvesting will yield.
 
 ## YieldNames
-*Array of int numbers*<br/>
-The numbers of each Gear Item that harvesting will yield
+*Array of string text*<br/>
+The names of the Gear Items that harvesting will yield.
+
+## RequiredToolNames
+*Array of string text*<br/>
+The names of the ToolItems that can be used to harvest. Leave empty for harvesting by hand.
